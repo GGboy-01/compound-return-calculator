@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T09:32:09.810Z",
+  "generatedAt": "2026-12-02T04:55:48.261Z",
   "methodology": {
     "window": "5年交易日",
     "percentile": "当前收盘值在近5年每日收盘值中的经验分位",
@@ -54,12 +54,12 @@
     "sp500": {
       "indexName": "标普500",
       "indicator": "VIX",
-      "asOf": "2026-11-30",
-      "close": 21.96,
-      "previousAsOf": "2026-11-27",
-      "previousClose": 23.81,
-      "changePercent": -7.77,
-      "percentile5y": 76,
+      "asOf": "2026-12-01",
+      "close": 19.26,
+      "previousAsOf": "2026-11-30",
+      "previousClose": 21.96,
+      "changePercent": -12.3,
+      "percentile5y": 61.8,
       "sampleSize": 1289,
       "multiplier": 1.2,
       "sentiment": "偏恐慌",
@@ -77,24 +77,24 @@
     "nasdaq100": {
       "indexName": "纳斯达克100",
       "indicator": "VXN",
-      "asOf": "2026-11-30",
-      "close": 30.46,
-      "previousAsOf": "2026-11-27",
-      "previousClose": 33.34,
-      "changePercent": -8.64,
-      "percentile5y": 85.3,
+      "asOf": "2026-12-01",
+      "close": 27.26,
+      "previousAsOf": "2026-11-30",
+      "previousClose": 30.46,
+      "changePercent": -10.51,
+      "percentile5y": 73.7,
       "sampleSize": 1256,
-      "multiplier": 1.5,
-      "sentiment": "高度恐慌",
-      "tier": "fearful",
+      "multiplier": 1.2,
+      "sentiment": "偏恐慌",
+      "tier": "uneasy",
       "referenceIndex": {
         "name": "纳斯达克100",
         "symbol": "NDX",
-        "asOf": "2026-11-30",
-        "close": 27065.43,
-        "previousAsOf": "2026-11-27",
-        "previousClose": 26726.39,
-        "changePercent": 1.27
+        "asOf": "2026-12-01",
+        "close": 27523.77,
+        "previousAsOf": "2026-11-30",
+        "previousClose": 27065.43,
+        "changePercent": 1.69
       }
     }
   }
