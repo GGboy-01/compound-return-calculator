@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T16:22:06.818Z",
+  "generatedAt": "2026-12-03T09:23:24.409Z",
   "methodology": {
     "window": "5年交易日",
     "percentile": "当前收盘值在近5年每日收盘值中的经验分位",
@@ -54,35 +54,35 @@
     "sp500": {
       "indexName": "标普500",
       "indicator": "VIX",
-      "asOf": "2026-12-01",
-      "close": 19.26,
-      "previousAsOf": "2026-11-30",
-      "previousClose": 21.96,
-      "changePercent": -12.3,
-      "percentile5y": 61.8,
+      "asOf": "2026-12-02",
+      "close": 18.38,
+      "previousAsOf": "2026-12-01",
+      "previousClose": 19.26,
+      "changePercent": -4.57,
+      "percentile5y": 54.6,
       "sampleSize": 1289,
-      "multiplier": 1.2,
-      "sentiment": "偏恐慌",
-      "tier": "uneasy",
+      "multiplier": 1,
+      "sentiment": "正常",
+      "tier": "normal",
       "referenceIndex": {
         "name": "标普500",
         "symbol": "SPX",
-        "asOf": "2026-12-01",
-        "close": 7404.2,
-        "previousAsOf": "2026-11-30",
-        "previousClose": 7344.73,
-        "changePercent": 0.81
+        "asOf": "2026-12-02",
+        "close": 7401.26,
+        "previousAsOf": "2026-12-01",
+        "previousClose": 7404.2,
+        "changePercent": -0.04
       }
     },
     "nasdaq100": {
       "indexName": "纳斯达克100",
       "indicator": "VXN",
-      "asOf": "2026-12-01",
-      "close": 27.26,
-      "previousAsOf": "2026-11-30",
-      "previousClose": 30.46,
-      "changePercent": -10.51,
-      "percentile5y": 73.7,
+      "asOf": "2026-12-02",
+      "close": 26.46,
+      "previousAsOf": "2026-12-01",
+      "previousClose": 27.26,
+      "changePercent": -2.93,
+      "percentile5y": 70.2,
       "sampleSize": 1256,
       "multiplier": 1.2,
       "sentiment": "偏恐慌",
@@ -90,11 +90,11 @@
       "referenceIndex": {
         "name": "纳斯达克100",
         "symbol": "NDX",
-        "asOf": "2026-12-01",
-        "close": 27523.77,
-        "previousAsOf": "2026-11-30",
-        "previousClose": 27065.43,
-        "changePercent": 1.69
+        "asOf": "2026-12-02",
+        "close": 27367.56,
+        "previousAsOf": "2026-12-01",
+        "previousClose": 27523.77,
+        "changePercent": -0.57
       }
     }
   }
