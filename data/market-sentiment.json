@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T02:37:03.491Z",
+  "generatedAt": "2026-12-05T07:35:39.401Z",
   "methodology": {
     "window": "5年交易日",
     "percentile": "当前收盘值在近5年每日收盘值中的经验分位",
@@ -90,11 +90,11 @@
       "referenceIndex": {
         "name": "纳斯达克100",
         "symbol": "NDX",
-        "asOf": "2026-12-03",
-        "close": 27610.99,
-        "previousAsOf": "2026-12-02",
-        "previousClose": 27367.56,
-        "changePercent": 0.89
+        "asOf": "2026-12-04",
+        "close": 26895.39,
+        "previousAsOf": "2026-12-03",
+        "previousClose": 27610.99,
+        "changePercent": -2.59
       }
     }
   }
