@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T04:59:26.734Z",
+  "generatedAt": "2026-12-09T22:43:38.221Z",
   "methodology": {
     "window": "5年交易日",
     "percentile": "当前收盘值在近5年每日收盘值中的经验分位",
@@ -67,11 +67,11 @@
       "referenceIndex": {
         "name": "标普500",
         "symbol": "SPX",
-        "asOf": "2026-12-07",
-        "close": 7222.54,
-        "previousAsOf": "2026-12-04",
-        "previousClose": 7297.07,
-        "changePercent": -1.02
+        "asOf": "2026-12-08",
+        "close": 7257.08,
+        "previousAsOf": "2026-12-07",
+        "previousClose": 7222.54,
+        "changePercent": 0.48
       }
     },
     "nasdaq100": {
