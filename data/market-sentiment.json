@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T23:28:19.343Z",
+  "generatedAt": "2026-12-10T02:55:31.134Z",
   "methodology": {
     "window": "5年交易日",
     "percentile": "当前收盘值在近5年每日收盘值中的经验分位",
@@ -54,12 +54,12 @@
     "sp500": {
       "indexName": "标普500",
       "indicator": "VIX",
-      "asOf": "2026-12-08",
-      "close": 21.83,
-      "previousAsOf": "2026-12-07",
-      "previousClose": 23.26,
-      "changePercent": -6.15,
-      "percentile5y": 75.6,
+      "asOf": "2026-12-09",
+      "close": 20.73,
+      "previousAsOf": "2026-12-08",
+      "previousClose": 21.83,
+      "changePercent": -5.04,
+      "percentile5y": 70.7,
       "sampleSize": 1289,
       "multiplier": 1.2,
       "sentiment": "偏恐慌",
