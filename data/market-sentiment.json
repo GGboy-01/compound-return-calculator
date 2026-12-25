@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T05:56:31.147Z",
+  "generatedAt": "2026-12-25T00:36:15.257Z",
   "methodology": {
     "window": "5年交易日",
     "percentile": "当前收盘值在近5年每日收盘值中的经验分位",
@@ -77,12 +77,12 @@
     "nasdaq100": {
       "indexName": "纳斯达克100",
       "indicator": "VXN",
-      "asOf": "2026-12-23",
-      "close": 21.07,
-      "previousAsOf": "2026-12-22",
-      "previousClose": 23.72,
-      "changePercent": -11.17,
-      "percentile5y": 37.6,
+      "asOf": "2026-12-24",
+      "close": 20.14,
+      "previousAsOf": "2026-12-23",
+      "previousClose": 21.07,
+      "changePercent": -4.41,
+      "percentile5y": 30.9,
       "sampleSize": 1256,
       "multiplier": 0.9,
       "sentiment": "偏平静",
