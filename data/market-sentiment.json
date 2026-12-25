@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T00:36:15.257Z",
+  "generatedAt": "2026-12-25T05:51:02.409Z",
   "methodology": {
     "window": "5年交易日",
     "percentile": "当前收盘值在近5年每日收盘值中的经验分位",
@@ -54,12 +54,12 @@
     "sp500": {
       "indexName": "标普500",
       "indicator": "VIX",
-      "asOf": "2026-12-23",
-      "close": 15.68,
-      "previousAsOf": "2026-12-22",
-      "previousClose": 17.35,
-      "changePercent": -9.63,
-      "percentile5y": 28.5,
+      "asOf": "2026-12-24",
+      "close": 14.82,
+      "previousAsOf": "2026-12-23",
+      "previousClose": 15.68,
+      "changePercent": -5.48,
+      "percentile5y": 20.3,
       "sampleSize": 1289,
       "multiplier": 0.9,
       "sentiment": "偏平静",
@@ -90,11 +90,11 @@
       "referenceIndex": {
         "name": "纳斯达克100",
         "symbol": "NDX",
-        "asOf": "2026-12-23",
-        "close": 27865.04,
-        "previousAsOf": "2026-12-22",
-        "previousClose": 27528.26,
-        "changePercent": 1.22
+        "asOf": "2026-12-24",
+        "close": 28003.51,
+        "previousAsOf": "2026-12-23",
+        "previousClose": 27865.04,
+        "changePercent": 0.5
       }
     }
   }
