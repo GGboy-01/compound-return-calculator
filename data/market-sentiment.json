@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T02:41:12.825Z",
+  "generatedAt": "2026-12-30T06:07:45.258Z",
   "methodology": {
     "window": "5年交易日",
     "percentile": "当前收盘值在近5年每日收盘值中的经验分位",
@@ -67,11 +67,11 @@
       "referenceIndex": {
         "name": "标普500",
         "symbol": "SPX",
-        "asOf": "2026-12-28",
-        "close": 7418.97,
-        "previousAsOf": "2026-12-24",
-        "previousClose": 7430.93,
-        "changePercent": -0.16
+        "asOf": "2026-12-29",
+        "close": 7393.4,
+        "previousAsOf": "2026-12-28",
+        "previousClose": 7418.97,
+        "changePercent": -0.34
       }
     },
     "nasdaq100": {
@@ -90,11 +90,11 @@
       "referenceIndex": {
         "name": "纳斯达克100",
         "symbol": "NDX",
-        "asOf": "2026-12-28",
-        "close": 27924.63,
-        "previousAsOf": "2026-12-24",
-        "previousClose": 28003.51,
-        "changePercent": -0.28
+        "asOf": "2026-12-29",
+        "close": 27755.77,
+        "previousAsOf": "2026-12-28",
+        "previousClose": 27924.63,
+        "changePercent": -0.6
       }
     }
   }
